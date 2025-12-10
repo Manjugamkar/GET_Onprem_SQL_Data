@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "zoyo-spfx-poc-client-side-solution",
+    "id": "2a41afd0-4c9b-4dc8-a6e7-c649f7fff2f2",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "zoyo-spfx-poc description"
+      },
+      "longDescription": {
+        "default": "zoyo-spfx-poc description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "zoyo-spfx-poc Feature",
+        "description": "The feature that activates elements of the zoyo-spfx-poc solution.",
+        "id": "9909def3-6a78-48fd-8a5e-71272a2cb0e5",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/zoyo-spfx-poc.sppkg"
+  }
+}

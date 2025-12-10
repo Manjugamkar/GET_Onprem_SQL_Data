@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sql-field-finder-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/sqlFieldFinder/SqlFieldFinderWebPart.js",
+          "manifest": "./src/webparts/sqlFieldFinder/SqlFieldFinderWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SqlFieldFinderWebPartStrings": "lib/webparts/sqlFieldFinder/loc/{locale}.js"
+  }
+}

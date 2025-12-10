@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "fetch-on-prem-data-client-side-solution",
+    "id": "97b77e26-fb9e-48ba-900a-0c1292d74698",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": " FetchOnPremData description"
+      },
+      "longDescription": {
+        "default": " FetchOnPremData description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "fetch-on-prem-data Feature",
+        "description": "The feature that activates elements of the fetch-on-prem-data solution.",
+        "id": "c55da159-6860-4cb7-8893-3fdbfa92fcb3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/fetch-on-prem-data.sppkg"
+  }
+}

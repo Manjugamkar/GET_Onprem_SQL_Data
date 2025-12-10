@@ -1,0 +1,6 @@
+@ZayoFieldChangeAPI_HostAddress = http://localhost:5112
+
+GET {{ZayoFieldChangeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
